@@ -14,10 +14,10 @@
   "author": "smart-doc",
   "license": "ISC",
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.1",
     "esbuild": "^0.28.2",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "vitepress": "^1.6.4"
   },
   "dependencies": {
