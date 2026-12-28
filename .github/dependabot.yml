@@ -23,3 +23,7 @@ updates:
       npm-dependencies:
         patterns:
           - "*"
+    # Vite 5 (bundled with VitePress 1.6.4) uses the legacy sass API, removed in sass 2.0
+    ignore:
+      - dependency-name: "sass"
+        update-types: ["version-update:semver-major"]
