@@ -17,7 +17,7 @@
     "@types/node": "^26.6.12",
     "@vitejs/plugin-vue": "^6.1.2",
     "esbuild": "^0.28.2",
-    "sass": "^2.2.0",
+    "sass": "^1.109.0",
     "vitepress": "^1.6.4"
   },
   "dependencies": {
